@@ -10,7 +10,8 @@
 
 int main(int argc, char **argv) {
 
-    printf("Mira Christensen\n");
+    printf("Mira Christensen!\n");
+    printf("Computer Science\n");
 
     return 0;
 }
